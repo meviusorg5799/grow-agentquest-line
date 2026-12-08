@@ -1,0 +1,1 @@
+Turn each AgentQuest badge mint into a streak engine: every consecutive daily check-in after minting moves that badge one step toward its next tier, so a missed day visibly stalls the climb and returning to check in restarts it.
